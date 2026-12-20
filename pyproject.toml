@@ -1,0 +1,93 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "channels-paymos"
+version = "1.0.0"
+description = "Django Channels 4.x ASGI consumers for real-time Paymos payment status WebSockets, verified webhook ingestion, partitioned group broadcasting, HMAC-SHA256 signing, and fail-closed secret redaction"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [
+  { name = "Alex Volkov", email = "alex@paymos.io" },
+]
+maintainers = [
+  { name = "Paymos Labs", email = "support@paymos.io" },
+]
+keywords = [
+  "django",
+  "django-channels",
+  "channels",
+  "asgi",
+  "websocket",
+  "paymos",
+  "payments",
+  "crypto",
+  "stablecoins",
+  "usdt",
+  "usdc",
+  "xaut",
+  "webhooks",
+  "hmac",
+  "rfc9457",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Web Environment",
+  "Framework :: Django",
+  "Framework :: Django :: 4.2",
+  "Framework :: Django :: 5.0",
+  "Framework :: Django :: 5.1",
+  "Framework :: Django :: 5.2",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Security :: Cryptography",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Typing :: Typed",
+]
+dependencies = [
+  "channels>=4.0,<5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "daphne>=4.0.0",
+  "pytest>=8.0.0",
+  "pytest-asyncio>=0.24.0",
+  "pyflakes>=3.2.0",
+  "build>=1.2.1",
+  "twine>=6.1.0",
+]
+
+[project.urls]
+Homepage = "https://paymos.io/docs/webhooks/verify"
+Documentation = "https://paymos.io/docs/overview"
+Repository = "https://github.com/Paymos-labs/channels-paymos"
+Issues = "https://github.com/Paymos-labs/channels-paymos/issues"
+Changelog = "https://github.com/Paymos-labs/channels-paymos/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+channels_paymos = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
