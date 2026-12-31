@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "channels-paymos"
-version = "1.0.0"
+version = "1.0.1"
 description = "Django Channels 4.x ASGI consumers for real-time Paymos payment status WebSockets, verified webhook ingestion, partitioned group broadcasting, HMAC-SHA256 signing, and fail-closed secret redaction"
 readme = "README.md"
 license = "MIT"
