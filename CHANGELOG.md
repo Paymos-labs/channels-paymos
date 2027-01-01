@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.2] - 2027-01-01
+
+- fix(plugins): add missing CIs, restore 4 PyPI auto-triggers, harden 21 lockfile-less JS/TS workflows
+
 ## [1.0.1] - 2026-12-31
 
 - fix(ecosystem): align mirror keys with repo names and fix conformance/version tests in 5 mirrors
